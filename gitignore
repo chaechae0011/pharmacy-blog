@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Streamlit 비밀키 (절대 커밋 금지)
+.streamlit/secrets.toml
+
+# 업로드된 제품 PDF / 산출물 (개인·영업 정보 보호)
+*.pdf
+uploads/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
